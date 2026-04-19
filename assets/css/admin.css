@@ -1,0 +1,23 @@
+/*
+ * Theme Switcher — plugin-specific admin styles
+ *
+ * @since 2.0.0
+ */
+
+/* Settings page wrapper */
+#azrcrv-ts-general .form-table th {
+	width: 220px;
+}
+
+#azrcrv-ts-general .form-table td .description {
+	display: block;
+	margin-top: 4px;
+	color: #666;
+	font-style: italic;
+}
+
+#azrcrv-ts-general .azrcrv-settings-section-heading h2 {
+	font-size: 1em;
+	margin: 0;
+	padding: 0;
+}

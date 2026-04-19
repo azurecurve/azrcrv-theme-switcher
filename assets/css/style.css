@@ -1,0 +1,124 @@
+/*
+ * Theme Switcher — front-end stylesheet
+ * Provides default, low-specificity styles for all azrcrv-ts-* classes.
+ * Override any rule from your active theme's stylesheet.
+ *
+ * @since 2.0.0
+ */
+
+/* ─── Outer wrapper ───────────────────────────────────────────────────────── */
+
+.azrcrv-ts-switcher {
+	display: block;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+/* ─── Dropdown mode ───────────────────────────────────────────────────────── */
+
+.azrcrv-ts-switcher--dropdown {
+	width: 100%;
+}
+
+.azrcrv-ts-form {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.4em;
+	margin: 0;
+	padding: 0;
+}
+
+.azrcrv-ts-select {
+	flex: 1 1 auto;
+	width: 100%;
+	box-sizing: border-box;
+	padding: 0.3em 0.5em;
+	font-size: inherit;
+	font-family: inherit;
+	line-height: 1.4;
+	border: 1px solid currentColor;
+	border-radius: 3px;
+	background-color: transparent;
+	color: inherit;
+	cursor: pointer;
+}
+
+.azrcrv-ts-select:focus {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+/* Submit button — visible by default; hidden via JS when JS is available */
+
+.azrcrv-ts-submit {
+	flex: 0 0 auto;
+	padding: 0.3em 0.8em;
+	font-size: inherit;
+	font-family: inherit;
+	line-height: 1.4;
+	border: 1px solid currentColor;
+	border-radius: 3px;
+	background-color: transparent;
+	color: inherit;
+	cursor: pointer;
+}
+
+.azrcrv-ts-submit:hover,
+.azrcrv-ts-submit:focus {
+	opacity: 0.75;
+}
+
+/* JS hides the button once the change listener is attached */
+
+.azrcrv-ts-submit.azrcrv-ts-js-hidden {
+	display: none;
+}
+
+/* ─── Option elements ─────────────────────────────────────────────────────── */
+
+.azrcrv-ts-option {
+	/* browser-native <option> — limited styling possible */
+}
+
+.azrcrv-ts-option--active {
+	font-weight: bold;
+}
+
+.azrcrv-ts-option--reset {
+	font-style: italic;
+}
+
+/* ─── List mode ───────────────────────────────────────────────────────────── */
+
+.azrcrv-ts-switcher--list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.azrcrv-ts-item {
+	display: block;
+	margin: 0;
+	padding: 0.15em 0;
+	line-height: 1.5;
+}
+
+.azrcrv-ts-item--active {
+	font-weight: bold;
+}
+
+.azrcrv-ts-item--reset {
+	font-style: italic;
+}
+
+.azrcrv-ts-link {
+	color: inherit;
+	text-decoration: none;
+}
+
+.azrcrv-ts-link:hover,
+.azrcrv-ts-link:focus {
+	text-decoration: underline;
+}

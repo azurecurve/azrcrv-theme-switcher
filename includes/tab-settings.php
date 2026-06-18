@@ -20,7 +20,7 @@ $tab_settings = '
 
 	<tr>
 		<th scope="row" colspan="2" class="azrcrv-settings-section-heading">
-			' . esc_html__( 'Display', 'azrcrv-ts' ) . '
+			<h2 class="azrcrv-settings-section-heading">' . esc_html__( 'Display', 'azrcrv-ts' ) . '</h2>
 		</th>
 	</tr>
 
@@ -51,7 +51,7 @@ $tab_settings = '
 
 	<tr>
 		<th scope="row" colspan="2" class="azrcrv-settings-section-heading">
-			' . esc_html__( 'Theme Filtering', 'azrcrv-ts' ) . '
+			<h2 class="azrcrv-settings-section-heading">' . esc_html__( 'Theme Filtering', 'azrcrv-ts' ) . '</h2>
 		</th>
 	</tr>
 
@@ -77,7 +77,7 @@ $tab_settings = '
 
 	<tr>
 		<th scope="row" colspan="2" class="azrcrv-settings-section-heading">
-			' . esc_html__( 'Cookie', 'azrcrv-ts' ) . '
+			<h2 class="azrcrv-settings-section-heading">' . esc_html__( 'Cookie', 'azrcrv-ts' ) . '</h2>
 		</th>
 	</tr>
 
@@ -93,7 +93,7 @@ $tab_settings = '
 
 	<tr>
 		<th scope="row" colspan="2" class="azrcrv-settings-section-heading">
-			' . esc_html__( 'Access Restriction', 'azrcrv-ts' ) . '
+			<h2 class="azrcrv-settings-section-heading">' . esc_html__( 'Access Restriction', 'azrcrv-ts' ) . '</h2>
 		</th>
 	</tr>
 
@@ -123,7 +123,7 @@ $tab_settings = '
 
 	<tr>
 		<th scope="row" colspan="2" class="azrcrv-settings-section-heading">
-			' . esc_html__( 'Reset Option', 'azrcrv-ts' ) . '
+			<h2 class="azrcrv-settings-section-heading">' . esc_html__( 'Reset Option', 'azrcrv-ts' ) . '</h2>
 		</th>
 	</tr>
 
@@ -151,7 +151,7 @@ $tab_settings = '
 
 	<tr>
 		<th scope="row" colspan="2" class="azrcrv-settings-section-heading">
-			' . esc_html__( 'Multisite', 'azrcrv-ts' ) . '
+			<h2 class="azrcrv-settings-section-heading">' . esc_html__( 'Multisite', 'azrcrv-ts' ) . '</h2>
 		</th>
 	</tr>
 

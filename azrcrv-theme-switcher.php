@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name: Theme Switcher
  * Description: Allows users to easily switch themes on the front end (ideal for light/dark mode).
- * Version: 2.0.0
+ * Version: 2.0.1
  * Requires CP: 1.0
  * Requires PHP: 8.2
  * Author: azurecurve
@@ -36,7 +36,7 @@ const DEVELOPER_RAW_LINK  = 'https://development.azurecurve.co.uk/classicpress-p
 const DEVELOPER_LINK      = '<a href="' . DEVELOPER_RAW_LINK . '">' . DEVELOPER_NAME . '</a>';
 
 const PLUGIN_NAME       = 'Theme Switcher';
-const PLUGIN_SHORT_SLUG = 'azrcrv-ts';
+const PLUGIN_SHORT_SLUG = 'theme-switcher';
 const PLUGIN_SLUG       = 'azrcrv-' . PLUGIN_SHORT_SLUG;
 const PLUGIN_HYPHEN     = 'azrcrv-ts';
 const PLUGIN_UNDERSCORE = 'azrcrv_ts';
@@ -106,6 +106,15 @@ require_once dirname( PLUGIN_FILE ) . '/includes/functions-widget.php';
 require_once dirname( PLUGIN_FILE ) . '/includes/plugin-functionality.php';
 
 /**
- * Load backwards compatibility functionality.
+ * Backwards-compatible public template function.
+ *
+ * Allows themes to call azc_ts_theme_switcher() directly without needing to
+ * know about the namespace. Retained from v1.x for backwards compatibility.
+ *
+ * @since 1.0.0
+ *
+ * @param string $type 'dropdown' or 'list'.
  */
-require_once dirname( PLUGIN_FILE ) . '/includes/functions-backcompat.php';
+function azc_ts_theme_switcher( string $type = 'list' ): void {
+	echo \azurecurve\ThemeSwitcher\get_switcher_markup( $type ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+}

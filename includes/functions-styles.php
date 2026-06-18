@@ -12,7 +12,7 @@ namespace azurecurve\ThemeSwitcher;
  */
 function register_admin_styles(): void {
 	wp_register_style( PLUGIN_HYPHEN . '-admin-styles',     esc_url_raw( plugins_url( '../assets/css/admin.css',             __FILE__ ) ), array(), '2.0.0' );
-	wp_register_style( 'azrcrv-admin-standard-styles',     esc_url_raw( plugins_url( '../assets/css/admin-standard.css',    __FILE__ ) ), array(), '26.4.19' );
+	wp_register_style( 'azrcrv-admin-standard-styles',     esc_url_raw( plugins_url( '../assets/css/admin-standard.css',    __FILE__ ) ), array(), '26.6.18' );
 	wp_register_style( 'azrcrv-pluginmenu-admin-styles',   esc_url_raw( plugins_url( '../assets/css/admin-pluginmenu.css',  __FILE__ ) ), array(), '26.4.19' );
 }
 

@@ -6,25 +6,28 @@
 namespace azurecurve\ThemeSwitcher;
 
 /**
- * Custom plugin image path for Update Manager.
- *
- * @since 1.2.0
- *
- * @param string $path Existing path.
- * @return string
+ * Prevent direct access.
  */
-function custom_image_path( string $path ): string {
-	return plugin_dir_path( PLUGIN_FILE ) . 'assets/pluginimages';
+if ( ! defined( 'ABSPATH' ) ) {
+	die();
 }
 
 /**
- * Custom plugin image URL for Update Manager.
- *
- * @since 1.2.0
- *
- * @param string $url Existing URL.
- * @return string
+ * Custom plugin image path for Update Manager.
  */
-function custom_image_url( string $url ): string {
-	return esc_url_raw( plugin_dir_url( PLUGIN_FILE ) . 'assets/pluginimages' );
+function custom_image_path( string $path ): string {
+    if (strpos($path, PLUGIN_SLUG) !== false){
+        $path = plugin_dir_path( PLUGIN_FILE ).'assets/images';
+    }
+    return $path;
+}
+
+/**
+ * Custom plugin image url.
+ */
+function custom_image_url( $url ) {
+    if (strpos($url, PLUGIN_SLUG) !== false){
+        $url = plugin_dir_url( PLUGIN_FILE ).'assets/images';
+    }
+    return $url;
 }

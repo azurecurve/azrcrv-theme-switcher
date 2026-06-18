@@ -1,8 +1,17 @@
 === Theme Switcher ===
+Contributors: azurecurve
+Donate link: https://development.azurecurve.co.uk/support-development/
+Tags: theme, switcher, dark mode, light mode
+Requires at least: 1.0
+Tested up to: 2.0
+Requires PHP: 8.2
+Stable tag: 2.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Allows users to easily switch themes on the front end — ideal for offering a light/dark mode toggle.
 
 == Description ==
-
-# Description
 
 Theme Switcher lets site visitors switch between installed themes from the front end of your ClassicPress site. A cookie stores each user's preference, so their choice persists across visits.
 
@@ -22,14 +31,17 @@ Theme Switcher lets site visitors switch between installed themes from the front
 
 == Installation ==
 
-# Installation
-
 1. Upload the `azrcrv-theme-switcher` folder to `/wp-content/plugins/`.
 2. Activate the plugin via **Plugins** in the admin.
 3. Configure via **azurecurve → Theme Switcher**.
 4. Add the widget, use the `[theme_switcher]` shortcode, or call `azc_ts_theme_switcher()` from a template.
 
 == Changelog ==
+
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-theme-switcher/releases/tag/v2.0.1)
+ * Upgrade UpdateClient.
+ * Update azurecurve plugins list.
+ * Replace jquery with vanilla js.
 
 ### [Version 2.0.0](https://github.com/azurecurve/azrcrv-theme-switcher/releases/tag/v2.0.0)
 * Restructured to namespace-based, multi-file architecture matching azurecurve plugin family standards.

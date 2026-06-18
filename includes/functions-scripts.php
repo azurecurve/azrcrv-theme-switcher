@@ -11,8 +11,8 @@ namespace azurecurve\ThemeSwitcher;
  * @since 2.0.0
  */
 function register_admin_scripts(): void {
-	wp_register_script( PLUGIN_HYPHEN . '-admin-jquery',    esc_url_raw( plugins_url( '../assets/jquery/admin.js',           __FILE__ ) ), array(), '2.0.0', true );
-	wp_register_script( 'azrcrv-admin-standard-jquery',    esc_url_raw( plugins_url( '../assets/jquery/admin-standard.js',  __FILE__ ) ), array(), '22.3.2', true );
+	wp_register_script( PLUGIN_HYPHEN . '-admin-js',    esc_url_raw( plugins_url( '../assets/js/admin.js',           __FILE__ ) ), array(), '2.0.0', true );
+	wp_register_script( 'azrcrv-admin-standard-js', esc_url_raw( plugins_url( '../assets/js/admin-standard.js', __FILE__ ) ), array(), '26.6.8', true );
 }
 
 /**
@@ -28,8 +28,8 @@ function enqueue_admin_scripts(): void {
 		|| $pagenow === 'profile.php'
 		|| $pagenow === 'edit-user.php'
 	) {
-		wp_enqueue_script( PLUGIN_HYPHEN . '-admin-jquery' );
-		wp_enqueue_script( 'azrcrv-admin-standard-jquery' );
+		wp_enqueue_script( PLUGIN_HYPHEN . '-admin-js' );
+		wp_enqueue_script( 'azrcrv-admin-standard-js' );
 	}
 }
 
@@ -41,8 +41,8 @@ function enqueue_admin_scripts(): void {
 function register_frontend_scripts(): void {
 	wp_register_script(
 		PLUGIN_HYPHEN . '-frontend',
-		esc_url_raw( plugins_url( '../assets/jquery/frontend.js', __FILE__ ) ),
-		array( 'jquery' ),
+		esc_url_raw( plugins_url( '../assets/js/frontend.js', __FILE__ ) ),
+		array( ),
 		'2.0.0',
 		true
 	);

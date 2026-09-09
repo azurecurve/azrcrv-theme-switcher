@@ -153,7 +153,6 @@ Theme Switcher lets site visitors switch between installed themes from the front
 ### [Version 1.0.0](https://github.com/azurecurve/azrcrv-theme-switcher/releases/tag/v1.0.0)
 
 * Initial release for ClassicPress forked from azurecurve Theme Switcher which was forked from Theme Switcher.
- **azurecurve** was one of the first plugin developers to start developing for Classicpress; all plugins are available from [azurecurve Development](https://development.azurecurve.co.uk/) and are integrated with the [Update Manager plugin](https://directory.classicpress.net/plugins/update-manager) for fully integrated, no hassle, updates.
 
 ## Other Notes
 

@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name: Theme Switcher
  * Description: Allows users to easily switch themes (ideal for light/dark mode).
- * Version: 2.0.2
+ * Version: 2.0.3
  * Requires CP: 1.0
  * Requires PHP: 8.2
  * Author: azurecurve

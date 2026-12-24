@@ -32,6 +32,10 @@ Theme Switcher lets site visitors switch between installed themes from the front
 
 ## Changelog
 
+### [Version 2.0.3](https://github.com/azurecurve/azrcrv-theme-switcher/releases/tag/v2.0.3)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.2](https://github.com/azurecurve/azrcrv-theme-switcher/releases/tag/v2.0.2)
 
 * Update readme.md and remove readme.txt (not required for ClassicPress).
